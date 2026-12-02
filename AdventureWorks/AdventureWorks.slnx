@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="AdventureWorks.sqlproj">
+    <Build />
+    <Deploy />
+  </Project>
+</Solution>
